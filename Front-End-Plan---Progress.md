@@ -88,6 +88,6 @@ Bar/banner with Video: https://daily-dev-tips.com/posts/responsive-header-in-tai
 Navigation: https://v1.tailwindcss.com/components/navigation#
 
 
-Tailwind Notes
+### Tailwind Notes
 flex items-center: center vertically
 flex justify-center: center horizontally
